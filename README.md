@@ -59,7 +59,7 @@ industrial-vision-ai/
 │   ├── train_rl_benchmark.py         # PPO vs Random vs Fixed Scan benchmark
 │   └── plot_results.py               # Quality vs Compute curve generator
 └── .gitignore
-
+```
 
 ## Quickstart (Local)
 ### 1. Run the ActiveVision RL Benchmark
